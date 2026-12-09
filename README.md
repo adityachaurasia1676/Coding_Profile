@@ -40,6 +40,7 @@
 | [0771-jewels-and-stones](https://github.com/adityachaurasia1676/LeetCode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0819-most-common-word](https://github.com/adityachaurasia1676/LeetCode/tree/main/0819-most-common-word/) | Easy |
 | [0925-long-pressed-name](https://github.com/adityachaurasia1676/LeetCode/tree/main/0925-long-pressed-name/) | Easy |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/adityachaurasia1676/LeetCode/tree/main/1247-minimum-swaps-to-make-strings-equal/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityachaurasia1676/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1927-sum-game](https://github.com/adityachaurasia1676/LeetCode/tree/main/1927-sum-game/) | Medium |
 ## Dynamic Programming
@@ -303,6 +304,7 @@
 | [0509-fibonacci-number](https://github.com/adityachaurasia1676/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0836-rectangle-overlap](https://github.com/adityachaurasia1676/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/adityachaurasia1676/LeetCode/tree/main/1247-minimum-swaps-to-make-strings-equal/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/adityachaurasia1676/LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1927-sum-game](https://github.com/adityachaurasia1676/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityachaurasia1676/LeetCode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -441,6 +443,7 @@
 | [0397-integer-replacement](https://github.com/adityachaurasia1676/LeetCode/tree/main/0397-integer-replacement/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0455-assign-cookies](https://github.com/adityachaurasia1676/LeetCode/tree/main/0455-assign-cookies/) | Easy |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/adityachaurasia1676/LeetCode/tree/main/1247-minimum-swaps-to-make-strings-equal/) | Medium |
 | [1927-sum-game](https://github.com/adityachaurasia1676/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/adityachaurasia1676/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 ## Memoization
