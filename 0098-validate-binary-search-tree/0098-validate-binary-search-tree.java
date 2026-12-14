@@ -25,6 +25,12 @@ class Solution {
         if(node.val <= min || node.val >= max){
             return false ;
         } 
-        return valid(node.left, min, node.val) && valid(node.right, node.val, max);
+        boolean left = valid(node.left, min, node.val) ;
+        boolean right = valid(node.right, node.val, max);
+        if(left && right){
+            return true ;
+        }else {
+            return false ;
+        }
     }
 }
