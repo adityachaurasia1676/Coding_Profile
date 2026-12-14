@@ -514,16 +514,19 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
