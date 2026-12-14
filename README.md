@@ -51,6 +51,7 @@
 | [0022-generate-parentheses](https://github.com/adityachaurasia1676/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/adityachaurasia1676/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityachaurasia1676/LeetCode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0198-house-robber](https://github.com/adityachaurasia1676/LeetCode/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/adityachaurasia1676/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0392-is-subsequence](https://github.com/adityachaurasia1676/LeetCode/tree/main/0392-is-subsequence/) | Easy |
@@ -515,6 +516,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
@@ -522,6 +524,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
@@ -530,6 +533,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
@@ -545,4 +549,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 <!---LeetCode Topics End-->
