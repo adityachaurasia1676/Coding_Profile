@@ -513,12 +513,19 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 <!---LeetCode Topics End-->
