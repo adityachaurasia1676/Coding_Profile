@@ -434,6 +434,7 @@
 | [0100-same-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0112-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0127-word-ladder](https://github.com/adityachaurasia1676/LeetCode/tree/main/0127-word-ladder/) | Hard |
 | [0322-coin-change](https://github.com/adityachaurasia1676/LeetCode/tree/main/0322-coin-change/) | Medium |
 ## Knapsack Problem
@@ -521,6 +522,7 @@
 | [0100-same-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0112-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
@@ -532,6 +534,7 @@
 | [0098-validate-binary-search-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0101-symmetric-tree/) | Easy |
+| [0112-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
@@ -544,6 +547,7 @@
 | [0100-same-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0101-symmetric-tree/) | Easy |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/adityachaurasia1676/LeetCode/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0112-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityachaurasia1676/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/adityachaurasia1676/LeetCode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
