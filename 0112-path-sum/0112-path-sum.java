@@ -22,6 +22,8 @@ class Solution {
         targetSum -= root.val  ;
         if(targetSum == 0){
             return true ;
+        }else{
+            return false;
         }
 
         }
