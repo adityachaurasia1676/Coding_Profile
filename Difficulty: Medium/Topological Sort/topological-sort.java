@@ -1,30 +1,30 @@
 class Solution {
     ArrayList<Integer> topoSort(ArrayList<ArrayList<Integer>> adj) {
-        // code here
-        int n = adj.size() ;
-        Stack<Integer> st = new Stack<>() ;
-        boolean[] visit = new boolean[n] ;
+        int v = adj.size() ;
+        int[] degree = new int[v] ;
         
-        for(int i=0;i<n;i++){
-            if(!visit[i]){
-                dfs(i, adj, visit, st ) ;
+        for(int i = 0;i < v;i++){
+            for(int ver : adj.get(i)){
+                degree[ver]++ ;
             }
         }
-        ArrayList<Integer> res = new ArrayList<>() ;
-        while(!st.isEmpty()){
-            res.add(st.pop()) ;
-        }
-        return res ;
-    }
-    public void dfs(int i ,ArrayList<ArrayList<Integer>> adj ,boolean[] visit, Stack st ){
-    
-        visit[i] = true ;
-        
-        for(int c : adj.get(i)){
-            if(!visit[c]){
-                dfs(c, adj, visit, st) ;
+        Queue<Integer> q = new ArrayDeque<>() ;
+        for(int i=0;i<v;i++){
+            if(degree[i] == 0){
+                q.offer(i) ;
             }
         }
-        st.push(i) ;
+        ArrayList<Integer> ans = new ArrayList<>() ;
+        while(!q.isEmpty()){
+            int cur = q.poll() ;
+            ans.add(cur) ;
+            for(int node : adj.get(cur)){
+                degree[node]-- ;
+                if(degree[node] == 0){
+                    q.add(node) ;
+                }
+            }
+        }
+        return ans ;
     }
 }
