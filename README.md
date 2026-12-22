@@ -26,6 +26,7 @@
 | [0022-generate-parentheses](https://github.com/adityachaurasia1676/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/adityachaurasia1676/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0049-group-anagrams](https://github.com/adityachaurasia1676/LeetCode/tree/main/0049-group-anagrams/) | Medium |
+| [0067-add-binary](https://github.com/adityachaurasia1676/LeetCode/tree/main/0067-add-binary/) | Medium |
 | [0076-minimum-window-substring](https://github.com/adityachaurasia1676/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0127-word-ladder](https://github.com/adityachaurasia1676/LeetCode/tree/main/0127-word-ladder/) | Hard |
 | [0205-isomorphic-strings](https://github.com/adityachaurasia1676/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
@@ -277,6 +278,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/adityachaurasia1676/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/adityachaurasia1676/LeetCode/tree/main/0067-add-binary/) | Medium |
 | [0258-add-digits](https://github.com/adityachaurasia1676/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [0289-game-of-life](https://github.com/adityachaurasia1676/LeetCode/tree/main/0289-game-of-life/) | Medium |
 | [0412-fizz-buzz](https://github.com/adityachaurasia1676/LeetCode/tree/main/0412-fizz-buzz/) | Easy |
@@ -292,6 +294,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/adityachaurasia1676/LeetCode/tree/main/0067-add-binary/) | Medium |
 | [0191-number-of-1-bits](https://github.com/adityachaurasia1676/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/adityachaurasia1676/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0260-single-number-iii](https://github.com/adityachaurasia1676/LeetCode/tree/main/0260-single-number-iii/) | Medium |
@@ -306,6 +309,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/adityachaurasia1676/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/adityachaurasia1676/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/adityachaurasia1676/LeetCode/tree/main/0067-add-binary/) | Medium |
 | [0202-happy-number](https://github.com/adityachaurasia1676/LeetCode/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/adityachaurasia1676/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/adityachaurasia1676/LeetCode/tree/main/0258-add-digits/) | Easy |
