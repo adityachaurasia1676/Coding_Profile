@@ -148,6 +148,7 @@
 | [0051-n-queens](https://github.com/adityachaurasia1676/LeetCode/tree/main/0051-n-queens/) | Hard |
 | [0054-spiral-matrix](https://github.com/adityachaurasia1676/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/adityachaurasia1676/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0078-subsets](https://github.com/adityachaurasia1676/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityachaurasia1676/LeetCode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0164-maximum-gap](https://github.com/adityachaurasia1676/LeetCode/tree/main/0164-maximum-gap/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityachaurasia1676/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -301,6 +302,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/adityachaurasia1676/LeetCode/tree/main/0067-add-binary/) | Medium |
+| [0078-subsets](https://github.com/adityachaurasia1676/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0191-number-of-1-bits](https://github.com/adityachaurasia1676/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/adityachaurasia1676/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0260-single-number-iii](https://github.com/adityachaurasia1676/LeetCode/tree/main/0260-single-number-iii/) | Medium |
@@ -496,6 +498,7 @@
 | [0022-generate-parentheses](https://github.com/adityachaurasia1676/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/adityachaurasia1676/LeetCode/tree/main/0051-n-queens/) | Hard |
+| [0078-subsets](https://github.com/adityachaurasia1676/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/adityachaurasia1676/LeetCode/tree/main/0113-path-sum-ii/) | Medium |
 | [0494-target-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0494-target-sum/) | Medium |
 ## 0-1 Knapsack
