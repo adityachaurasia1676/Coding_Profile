@@ -2,6 +2,7 @@ class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
         Arrays.sort(nums) ;
         List<List<Integer>> res = new ArrayList<>() ;
+        HashSet<List<Integer>> map = new HashSet<>() ;
         int n = nums.length ;
         for(int i=0;i<(1 << n);i++){
             List<Integer> list = new ArrayList<>() ;
@@ -14,8 +15,10 @@ class Solution {
                 temp >>=1 ;
                 idx++ ;
             }
-            res.add(list) ;
+            if(map.add(list)){
+                res.add(list) ;
+            }
         }
-        return res.stream().distinct().toList() ;
+        return res ;
     }
 }
