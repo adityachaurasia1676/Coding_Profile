@@ -200,6 +200,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/adityachaurasia1676/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adityachaurasia1676/LeetCode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/adityachaurasia1676/LeetCode/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/adityachaurasia1676/LeetCode/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/adityachaurasia1676/LeetCode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/adityachaurasia1676/LeetCode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityachaurasia1676/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -322,6 +323,7 @@
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/adityachaurasia1676/LeetCode/tree/main/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/adityachaurasia1676/LeetCode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/adityachaurasia1676/LeetCode/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/adityachaurasia1676/LeetCode/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -426,6 +428,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/adityachaurasia1676/LeetCode/tree/main/0292-nim-game/) | Easy |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/adityachaurasia1676/LeetCode/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
