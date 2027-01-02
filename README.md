@@ -66,6 +66,7 @@
 | [0410-split-array-largest-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0494-target-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/adityachaurasia1676/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
+| [0646-maximum-length-of-pair-chain](https://github.com/adityachaurasia1676/LeetCode/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -139,6 +140,7 @@
 | [0414-third-maximum-number](https://github.com/adityachaurasia1676/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/adityachaurasia1676/LeetCode/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0455-assign-cookies](https://github.com/adityachaurasia1676/LeetCode/tree/main/0455-assign-cookies/) | Easy |
+| [0646-maximum-length-of-pair-chain](https://github.com/adityachaurasia1676/LeetCode/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/adityachaurasia1676/LeetCode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [1122-relative-sort-array](https://github.com/adityachaurasia1676/LeetCode/tree/main/1122-relative-sort-array/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/adityachaurasia1676/LeetCode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
@@ -188,6 +190,7 @@
 | [0500-keyboard-row](https://github.com/adityachaurasia1676/LeetCode/tree/main/0500-keyboard-row/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/adityachaurasia1676/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/adityachaurasia1676/LeetCode/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0665-non-decreasing-array](https://github.com/adityachaurasia1676/LeetCode/tree/main/0665-non-decreasing-array/) | Medium |
 | [0704-binary-search](https://github.com/adityachaurasia1676/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/adityachaurasia1676/LeetCode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
@@ -506,6 +509,7 @@
 | [0397-integer-replacement](https://github.com/adityachaurasia1676/LeetCode/tree/main/0397-integer-replacement/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/adityachaurasia1676/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0455-assign-cookies](https://github.com/adityachaurasia1676/LeetCode/tree/main/0455-assign-cookies/) | Easy |
+| [0646-maximum-length-of-pair-chain](https://github.com/adityachaurasia1676/LeetCode/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/adityachaurasia1676/LeetCode/tree/main/1247-minimum-swaps-to-make-strings-equal/) | Medium |
 | [1927-sum-game](https://github.com/adityachaurasia1676/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/adityachaurasia1676/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -650,4 +654,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/adityachaurasia1676/LeetCode/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/adityachaurasia1676/LeetCode/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 <!---LeetCode Topics End-->
